@@ -1,0 +1,170 @@
+/* MISSION */
+.mission-content {
+  max-width: 800px;
+}
+
+.mission-heading {
+  font-size: clamp(1.8rem, 3vw, 2.6rem);
+  font-weight: 500;
+  line-height: 1.35;
+  color: var(--color-white);
+  margin: 20px 0;
+}
+
+.mission-content > p {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-top: 16px;
+}
+
+/* PROCESS */
+.whoweare-process {
+  background: var(--color-dark);
+}
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  position: relative;
+}
+
+.process-card {
+  padding: 40px 28px;
+  background: var(--color-dark-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  position: relative;
+  text-align: center;
+  transition: all 0.5s var(--transition-elegant);
+}
+
+.process-card:hover {
+  border-color: rgba(212, 175, 55, 0.15);
+  transform: translateY(-4px);
+}
+
+.process-step {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 700;
+  background: var(--gradient-gold);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  opacity: 0.2;
+  margin-bottom: 12px;
+}
+
+.process-icon {
+  color: var(--color-gold);
+  margin-bottom: 16px;
+}
+
+.process-card h3 {
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  color: var(--color-white);
+  margin-bottom: 12px;
+}
+
+.process-card p {
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.process-connector {
+  display: none;
+}
+
+/* TEAM */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+.team-card {
+  overflow: hidden;
+  background: var(--color-dark-secondary);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  transition: all 0.5s var(--transition-elegant);
+}
+
+.team-card:hover {
+  border-color: rgba(212, 175, 55, 0.1);
+  transform: translateY(-4px);
+}
+
+.team-image-wrap {
+  position: relative;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+}
+
+.team-image-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--transition-elegant);
+}
+
+.team-card:hover .team-image-wrap img {
+  transform: scale(1.05);
+}
+
+.team-image-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, transparent 60%, rgba(10, 10, 10, 0.4) 100%);
+}
+
+.team-info {
+  padding: 24px;
+}
+
+.team-info h3 {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  color: var(--color-white);
+  margin-bottom: 4px;
+}
+
+.team-role {
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--color-gold);
+  display: block;
+  margin-bottom: 12px;
+}
+
+.team-info p {
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .process-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+
+  .team-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+    margin: 0 auto;
+  }
+}
